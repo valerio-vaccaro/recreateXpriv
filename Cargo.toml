@@ -1,0 +1,26 @@
+[package]
+name = "recreate_xpriv"
+version = "0.0.1"
+edition = "2024"
+authors = ["Valerio Vaccaro"]
+description = "GUI tool to derive BIP39/BIP32 keys and addresses (BIP44/49/84/86) and to recreate an account xprv from its xpub plus one non-hardened child private key, showing every calculation step."
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/valerio-vaccaro/recreateXpriv"
+homepage = "https://github.com/valerio-vaccaro/recreateXpriv"
+documentation = "https://github.com/valerio-vaccaro/recreateXpriv#readme"
+keywords = ["bitcoin", "bip32", "bip39", "xpub", "xprv"]
+categories = ["cryptography::cryptocurrencies", "gui"]
+exclude = ["docs/", "target/", ".gitignore"]
+
+[[bin]]
+name = "recreate_xpriv"
+path = "src/main.rs"
+
+[dependencies]
+bip39 = { version = "3.0.0", features = ["rand"] }
+bitcoin = "0.32.102"
+eframe = "0.38.0"
+
+[profile.dev]
+debug = 0

@@ -1,0 +1,32 @@
+# Rust build output
+target/
+**/*.rs.bk
+
+# Cargo.lock is committed on purpose (binary crate, reproducible CI builds)
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and profiling output
+*.log
+*.profraw
+profdata/
+
+# Local tooling state
+.claude
+.cursor
+.mcp.json
